@@ -7,9 +7,9 @@ cask "ansel-nightly" do
         verified: "github.com/aurelienpierreeng/ansel/"
   end
   on_intel do
-    version "0.0.0+5444.gb3fe211938"
-    sha256 "b034eed2e8e23b1fa7999a2b3a280955ff6a3f0d39e62925e0081fb291986d10"
-    url "https://github.com/aurelienpierreeng/ansel/releases/download/nightly-2026-11/Ansel-0.0.0%2B5444.gb3fe211938-i386.dmg",
+    version "0.0.0+5445.g07d60d0a53"
+    sha256 "b5251dee793f84bf6c3cb525666af158f5181f873c2fff373e65f15e5d1c814d"
+    url "https://github.com/aurelienpierreeng/ansel/releases/download/nightly-2026-11/Ansel-0.0.0%2B5445.g07d60d0a53-i386.dmg",
         verified: "github.com/aurelienpierreeng/ansel/"
   end
 
